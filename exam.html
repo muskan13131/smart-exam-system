@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exam Panel</title>
+  <link rel="stylesheet" href="css/exam.css">
+</head>
+<body>
+
+<div class="exam-container" id="examPage">
+
+  <div class="header">
+    <div>Student: <span id="studentName"></span></div>
+    <div>Time Left: <span id="timer"></span></div>
+  </div>
+
+  <div class="question-box">
+    <h3 id="questionText"></h3>
+    
+    <div class="options" id="optionsContainer"></div>
+  </div>
+
+  <div class="navigation">
+    <button id="prevBtn">Previous</button>
+    <button id="nextBtn">Next</button>
+    <button id="submitBtn" class="submit">Submit</button>
+  </div>
+
+  <div class="question-map" id="questionMap"></div>
+
+  <div id="warningBox" class="warning"></div>
+
+</div>
+
+<script src="data/questions.js"></script>
+<script src="js/timer.js"></script>
+<script src="js/proctor.js"></script>
+<script src="js/exam.js"></script>
+</body>
+</html>
